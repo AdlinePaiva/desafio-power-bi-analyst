@@ -42,6 +42,11 @@ Principais análises:
 • Filtro temporal por ano e mês
 
 
+<img width="1300" height="725" alt="dashboard-vendas-segmento png" src="https://github.com/user-attachments/assets/fd583a34-e28e-454b-be89-b8f250fa61a8" />
+
+
+
+
 2️⃣ Vendas e Lucratividade
 
 Página voltada à análise dos resultados financeiros e desempenho por país.
@@ -59,6 +64,11 @@ Principais análises:
 • Vendas por país
 
 
+<img width="1292" height="725" alt="dashboard-vendas-lucratividade" src="https://github.com/user-attachments/assets/ed02c79e-41fd-47db-aaab-bdd7e8ef1039" />
+
+
+
+
 3️⃣ Distribuição Geográfica
 
 Página destinada à análise da distribuição dos resultados.
@@ -70,6 +80,9 @@ Principais análises:
 • Lucro por país
 
 • Lucro por segmento
+
+<img width="1295" height="725" alt="dashboard-distribuicao-geografica" src="https://github.com/user-attachments/assets/ef4fe81b-3d26-4807-a0c5-296ed85c44f1" />
+
 
 
 🛠️ Ferramentas Utilizadas
